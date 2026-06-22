@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERROR CODE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="game-card">
+      <header class="top-bar">
+        <div>
+          <h1 id="resetTitle" class="title" title="처음으로 돌아가기">ERROR CODE</h1>
+          <p class="student">25730030 백채윤</p>
+        </div>
+
+        <div class="system-label">
+          <span class="live-dot"></span>
+          CORE TERMINAL // INTERACTIVE STORY
+        </div>
+      </header>
+
+      <section id="startScreen" class="start-screen">
+        <div class="start-inner">
+          <p class="eyebrow">GHOST ID ARCHIVE</p>
+          <h2>ERROR CODE</h2>
+          <p class="start-text">
+            퇴폐적인 하층 도시 · 선택형 비주얼노벨 웹게임
+          </p>
+          <button id="startBtn" class="primary-btn">게임 시작</button>
+        </div>
+      </section>
+
+      <section id="gameScreen" class="game-screen hidden">
+        <div class="media-panel">
+          <img id="sceneImage" class="scene-image" src="assets/images/scene0_workshop.png" alt="ERROR CODE scene image" />
+          <div id="sceneTag" class="scene-tag">#0 WORKSHOP</div>
+        </div>
+
+        <aside class="status-panel">
+          <h2>STATUS</h2>
+
+          <div class="stat-row danger">
+            <span>DANGER</span>
+            <strong id="dangerValue">0</strong>
+          </div>
+
+          <div class="stat-row core">
+            <span>CORE</span>
+            <strong id="coreValue">0</strong>
+          </div>
+
+          <div class="stat-row freedom">
+            <span>FREEDOM</span>
+            <strong id="freedomValue">0</strong>
+          </div>
+
+          <div class="signal-box">
+            <p>SOCKET SIGNAL</p>
+            <span id="signalText">ORANGE // UNSTABLE</span>
+          </div>
+        </aside>
+
+        <section class="story-panel">
+          <div class="story-header">
+            <span id="sceneNumber">#0</span>
+            <h2 id="sceneTitle">정비소</h2>
+          </div>
+
+          <div id="storyText" class="story-text"></div>
+
+          <div id="choiceBox" class="choice-box"></div>
+
+          <p id="effectText" class="effect-text"></p>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
