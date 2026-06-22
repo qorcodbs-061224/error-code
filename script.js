@@ -3,7 +3,7 @@ const scenes = {
     id: "#0",
     tag: "#0 WORKSHOP",
     title: "정비소",
-    image: "assets/images/scene0_workshop.png",
+    image: "images/scene0_workshop.png",
     signal: "ORANGE SOCKET // UNSTABLE",
     text: [
       "오프라인 정비소의 공기는 기름 냄새와 수증기로 가득하다.",
@@ -21,7 +21,7 @@ const scenes = {
     id: "#1",
     tag: "#1 CORE UPLINK",
     title: "진의 연락",
-    image: "assets/images/scene1_jin_call.png",
+    image: "images/scene1_jin_call.png",
     signal: "INCOMING // JIN",
     text: [
       "불법 소켓에 주황색 스파크가 튄다.",
@@ -39,7 +39,7 @@ const scenes = {
     id: "#2",
     tag: "#2 MECHANIC",
     title: "메카닉과의 충돌",
-    image: "assets/images/scene2_mechanic_conflict.png",
+    image: "images/scene2_mechanic_conflict.png",
     signal: "VEGA // LOCAL SIGNAL",
     text: [
       "베가는 공구를 내려놓지도 않은 채 이안을 노려본다.",
@@ -56,7 +56,7 @@ const scenes = {
     id: "#3",
     tag: "#3 BLACK TRANSIT",
     title: "브로커",
-    image: "assets/images/scene3_broker.png",
+    image: "images/scene3_broker.png",
     signal: "ROUTE SELECT // ILLEGAL",
     text: [
       "암시장 깊은 곳, 브로커는 두 개의 침입 루트를 제시한다.",
@@ -73,7 +73,7 @@ const scenes = {
     id: "#4",
     tag: "#4 GRAY ZONE",
     title: "밀항",
-    image: "assets/images/scene4_grayzone.png",
+    image: "images/scene4_grayzone.png",
     signal: "SURVEILLANCE // ACTIVE",
     text: [
       "붉은 스캐너 레이저가 안개를 가른다.",
@@ -90,7 +90,7 @@ const scenes = {
     id: "#5",
     tag: "#5 CORE ADMIN",
     title: "진과의 만남",
-    image: "assets/images/scene5_jin_meeting.png",
+    image: "images/scene5_jin_meeting.png",
     signal: "CORE OFFICER // JIN",
     text: [
       "깨끗한 거리, 밝은 조명, 차가운 물.",
@@ -108,7 +108,7 @@ const scenes = {
     id: "#6",
     tag: "#6 GREEN SOCKET",
     title: "초록 칩",
-    image: "assets/images/scene6_green_socket.png",
+    image: "images/scene6_green_socket.png",
     signal: "GREEN CHIP // CORE ACCESS",
     text: [
       "진은 손바닥 위에 작은 초록 칩을 올려놓는다.",
@@ -126,7 +126,7 @@ const scenes = {
     id: "#7",
     tag: "#7 RESTRICTED AREA",
     title: "지하의 흔적",
-    image: "assets/images/scene7_forbidden_access.png",
+    image: "images/scene7_forbidden_access.png",
     signal: "ACCESS DENIED // LOG TRACE",
     text: [
       "진이 자리를 비운 사이, 잠긴 터미널이 깜빡인다.",
@@ -143,7 +143,7 @@ const scenes = {
     id: "#8",
     tag: "#8 VEGA PATCH",
     title: "베가의 패치코드",
-    image: "assets/images/scene8_vega_call.png",
+    image: "images/scene8_vega_call.png",
     signal: "VEGA // GHOST ID",
     text: [
       "소켓이 과부하되려는 순간, 낡은 패치코드가 끼어든다.",
@@ -161,7 +161,7 @@ const scenes = {
     id: "#9",
     tag: "#9 SECURITY RAID",
     title: "급습",
-    image: "assets/images/scene9_raid.png",
+    image: "images/scene9_raid.png",
     signal: "LOCKDOWN // TARGET TRACKED",
     text: [
       "보안 드론이 난입한다.",
@@ -178,7 +178,7 @@ const scenes = {
     id: "#10",
     tag: "#10 ERROR CODE",
     title: "ERROR",
-    image: "assets/images/scene10_error.png",
+    image: "images/scene10_error.png",
     signal: "SYSTEM FAILURE // SOCKET OVERLOAD",
     text: [
       "진은 떨리는 손으로 초록 칩을 건넨다.",
@@ -195,7 +195,7 @@ const scenes = {
     id: "#11",
     tag: "#11 VEGA / JIN",
     title: "베가와 진",
-    image: "assets/images/scene11_vega_jin.png",
+    image: "images/scene11_vega_jin.png",
     signal: "DUAL SIGNAL // COLLISION",
     text: [
       "베가의 통신은 아직 끊어지지 않았고, 진은 무너진 장비 옆에서 버티고 있다.",
@@ -213,7 +213,7 @@ const scenes = {
     id: "#12",
     tag: "#12 FINAL CHOICE",
     title: "최종 선택",
-    image: "assets/images/scene12_final_choice.png",
+    image: "images/scene12_final_choice.png",
     signal: "CORE / OFFLINE // SELECT",
     text: [
       "왼쪽에는 코어의 빛이 있다. 안전하고, 질서 있고, 숨 막힐 만큼 선명하다.",
@@ -231,7 +231,7 @@ const scenes = {
     id: "ENDING",
     tag: "CORE ENDING",
     title: "CORE ENDING",
-    image: "assets/images/ending_core.png",
+    image: "images/ending_core.png",
     signal: "ERROR CODE // REGISTERED",
     text: [
       "초록 칩이 작동한다.",
@@ -249,7 +249,7 @@ const scenes = {
     id: "ENDING",
     tag: "OFFLINE ENDING",
     title: "OFFLINE ENDING",
-    image: "assets/images/ending_offline.png",
+    image: "images/ending_offline.png",
     signal: "ERROR CODE // UNREGISTERED",
     text: [
       "비 냄새와 수증기가 폐 속으로 들어온다.",
